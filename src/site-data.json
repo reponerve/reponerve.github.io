@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-21T20:45:09.882Z",
+  "generatedAt": "2026-12-28T21:56:38.058Z",
   "source": {
     "repository": "reponerve/reponerve",
     "ref": "main"
   },
-  "version": "v1.6.0",
+  "version": "v1.5.0",
   "install": {
     "script": "curl -fsSL https://raw.githubusercontent.com/reponerve/reponerve/main/scripts/install.sh | bash",
     "npm": "npm install -g reponerve",
-    "go": "go install github.com/reponerve/reponerve/cmd/reponerve@v1.6.0"
+    "go": "go install github.com/reponerve/reponerve/cmd/reponerve@v1.5.0"
   },
   "stats": {
     "languages": 20,
